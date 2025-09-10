@@ -1,0 +1,38 @@
+```statblock
+layout: DCC RPG
+name: "Digger Henchmen"
+dice: true
+render: true
+description: "Quick on the Draw" 
+hp: "2d8 (hp16)"
+ac: "13"
+initiative: "+2" 
+action_dice: "1d20"
+movement: "30"
+alignment:  "C"
+for: "+2"
+ref: "+3"
+wil: "+1"
+crit_die: "d6"
+crit_table: [Tabela III](Tabelas-de-Crítico#Tabela-III)
+sp1:  "On a natural 20 with a pistol, deals +1d8 damage."
+sp2:  ""
+sp3: ""
+sp4: ""
+sp5: ""
+sp6: ""
+sp7: ""
+sp8: ""
+sp9: ""
+sp10: ""
+atck1:  "Pistol +2 (1d6 damage, 4 bullets)"
+atck2: "Knife +2 (1d6 damage)"
+atck3: ""
+atck4: ""
+atck5: ""
+atck6: ""
+atck7: ""
+atck8: ""
+atck9: ""
+atck10: ""
+```
